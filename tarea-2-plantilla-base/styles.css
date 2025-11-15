@@ -1,0 +1,57 @@
+/* Empiece la tarea aquí */
+:root {
+    --primary: #425FEC;
+    --secondary:#3A0DA4;
+    --background: linear-gradient(90deg, var(--primary) 0%, var(--secondary) 100%);
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background-color: #EDF2FB;
+    margin: 0;
+}
+
+header {
+    background: var(--background);
+    color: white;
+    text-align:center;
+}
+
+header img {
+    border-radius: 20px;
+}
+
+footer {
+    background: var(--secondary);
+    color: white;
+    text-align:center;
+}
+
+section {
+    background-color: white;
+    border-color: var(--secondary);
+    border-width: 2px;
+    border-style: solid;
+    border-radius:10px;
+    line-height: 25px;
+}
+
+section h2 {
+    color: var(--primary);
+    border-bottom-color:var(--primary);
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+}
+
+ul li:first-child {
+    font-weight: bold;
+}
+
+ol li:last-child {
+    color: var(--secondary);
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary);
+}
